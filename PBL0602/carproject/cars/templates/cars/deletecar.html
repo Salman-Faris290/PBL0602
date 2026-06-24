@@ -1,0 +1,13 @@
+{% extends 'cars/base.html' %}
+{% block content %}
+<h4>Delete Car Data</h4>
+<form method="POST" action="{% url 'deletecarsave' %}">
+    {% csrf_token %}
+    <div class="mb-3">
+        <label class="form-label">Car Name</label>
+        <input type="text" class="form-control" name="carName" required>
+    </div>
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a href="{% url 'readcar' %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

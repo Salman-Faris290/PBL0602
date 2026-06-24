@@ -1,0 +1,8 @@
+﻿{% extends 'cars/base.html' %}
+{% block content %}
+<div class="jumbotron">
+    <h3>Selamat Datang di Car Data Management</h3>
+    <p>Pilih menu di atas untuk mulai mengelola data mobil.</p>
+    <a href="{% url 'readcar' %}" class="btn btn-primary">Lihat Semua Data Mobil</a>
+</div>
+{% endblock %}
